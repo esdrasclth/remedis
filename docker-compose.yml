@@ -21,8 +21,6 @@ services:
         dockerfile: Dockerfile
       container_name: remedis_app
       restart: unless-stopped
-      ports:
-        - "3002:3000"
       labels:
         - "traefik.enable=true"
       environment:
