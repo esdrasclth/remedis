@@ -4,7 +4,7 @@
 
 ### Sistema de gestión clínica para clínicas de empresa
 
-### [🩺 remedis.brandsofts.com](https://remedis.brandsofts.com/)
+### [🩺 remedis.vercel.app](https://remedis.vercel.app/)
 
 [![Licencia AGPL v3](https://img.shields.io/badge/licencia-AGPL--3.0-d9f24a)](LICENSE)
 [![Node 20](https://img.shields.io/badge/node-20-d9f24a)](https://nodejs.org/)
@@ -113,7 +113,7 @@ El repositorio es un monorepo con las dos caras del producto:
 | App | Qué es | Producción |
 | --- | --- | --- |
 | **`apps/web`** | El sistema clínico | Dokploy · [app.remedis.brandsofts.com](https://app.remedis.brandsofts.com) |
-| **`apps/landing`** | La página pública | Vercel · [remedis.brandsofts.com](https://remedis.brandsofts.com) |
+| **`apps/landing`** | La página pública | Vercel · [remedis.vercel.app](https://remedis.vercel.app) |
 
 La landing no depende del sistema: solo enlaza al registro y al inicio de
 sesión.
