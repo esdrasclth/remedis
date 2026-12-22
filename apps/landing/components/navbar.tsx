@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
-import { APP_URL } from "@/lib/constants";
+import { CONTACT_HREF } from "@/lib/constants";
 
 const NAV = [
   { label: "Características", href: "#features" },
@@ -55,14 +55,7 @@ export function Navbar() {
         {/* Desktop CTAs */}
         <div className="hidden md:flex items-center gap-3">
           <a
-            href={`${APP_URL}/login`}
-            style={{ fontSize: "14px", fontWeight: 400, color: "#ffffff", borderRadius: "4px", padding: "10px 20px" }}
-            className="hover:bg-white/[0.04] transition-colors"
-          >
-            Iniciar sesión
-          </a>
-          <a
-            href={`${APP_URL}/register`}
+            href={CONTACT_HREF}
             style={{
               background: "#e4f222",
               color: "#0c0a08",
@@ -74,7 +67,7 @@ export function Navbar() {
             }}
             className="hover:opacity-90 transition-opacity"
           >
-            Probar gratis
+            Hablar con el equipo
           </a>
         </div>
 
@@ -103,14 +96,8 @@ export function Navbar() {
           ))}
           <div className="flex flex-col gap-3 pt-4">
             <a
-              href={`${APP_URL}/login`}
-              className="text-center border border-white/10 text-pure-white transition-colors hover:border-white/20"
-              style={{ fontSize: "14px", fontWeight: 400, borderRadius: "4px", padding: "10px 20px" }}
-            >
-              Iniciar sesión
-            </a>
-            <a
-              href={`${APP_URL}/register`}
+              href={CONTACT_HREF}
+              onClick={() => setOpen(false)}
               className="text-center hover:opacity-90 transition-opacity"
               style={{
                 background: "#e4f222",
@@ -121,7 +108,7 @@ export function Navbar() {
                 padding: "10px 20px",
               }}
             >
-              Probar 14 días gratis
+              Hablar con el equipo
             </a>
           </div>
         </div>

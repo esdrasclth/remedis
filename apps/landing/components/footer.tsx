@@ -1,4 +1,4 @@
-import { APP_URL } from "@/lib/constants";
+import { CONTACT_HREF } from "@/lib/constants";
 
 const LINKS = [
   {
@@ -14,8 +14,7 @@ const LINKS = [
     heading: "Recursos",
     items: [
       { label: "Preguntas frecuentes", href: "#faq" },
-      { label: "Iniciar sesión", href: `${APP_URL}/login` },
-      { label: "Crear cuenta", href: `${APP_URL}/register` },
+      { label: "Hablar con el equipo", href: CONTACT_HREF },
     ],
   },
   {

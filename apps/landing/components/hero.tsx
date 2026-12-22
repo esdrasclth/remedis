@@ -1,5 +1,5 @@
 import { ArrowRight, CheckCircle } from "lucide-react";
-import { APP_URL } from "@/lib/constants";
+import { CONTACT_HREF } from "@/lib/constants";
 
 const STATS = [
   { value: "2", label: "Tipos de clínica" },
@@ -85,7 +85,7 @@ export function Hero() {
 
         <div className="flex flex-col sm:flex-row items-start gap-3 mb-8" style={{ animation: "fadeInUp 0.6s 0.3s ease both" }}>
           <a
-            href={`${APP_URL}/register`}
+            href={CONTACT_HREF}
             className="flex items-center gap-2 hover:opacity-90 transition-opacity"
             style={{
               background: "#e4f222",
@@ -98,7 +98,7 @@ export function Hero() {
               textDecoration: "none",
             }}
           >
-            Comenzar gratis — 14 días
+            Solicitar información
             <ArrowRight style={{ width: 16, height: 16 }} />
           </a>
           <a
@@ -178,7 +178,7 @@ export function Hero() {
               style={{ background: "#222120", borderRadius: "4px", height: "24px" }}
             >
               <span style={{ fontSize: "11px", color: "#4d505d", fontFamily: "monospace" }}>
-                miempresa.remedis.brandsofts.com
+                Remedis — Mi Empresa
               </span>
             </div>
           </div>

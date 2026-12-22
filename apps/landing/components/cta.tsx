@@ -1,13 +1,7 @@
-"use client";
-
-import { useState } from "react";
 import { ArrowRight } from "lucide-react";
-import { APP_URL } from "@/lib/constants";
-import { ContactTeamModal } from "@/components/contact-team-modal";
+import { CONTACT_HREF } from "@/lib/constants";
 
 export function CTA() {
-  const [open, setOpen] = useState(false);
-
   return (
     <section className="py-32" style={{ background: "#ffffff" }}>
       <div className="max-w-6xl mx-auto px-6">
@@ -57,7 +51,7 @@ export function CTA() {
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
               <a
-                href={`${APP_URL}/register`}
+                href={CONTACT_HREF}
                 className="flex items-center gap-2 hover:opacity-90 transition-opacity w-full sm:w-auto justify-center"
                 style={{
                   background: "#e4f222",
@@ -70,31 +64,13 @@ export function CTA() {
                   boxShadow: "rgba(255,255,255,0.6) 0px 0px 2px 0px inset",
                 }}
               >
-                Comenzar gratis — 14 días
+                Hablar con el equipo
                 <ArrowRight style={{ width: 16, height: 16 }} />
               </a>
-              <button
-                type="button"
-                onClick={() => setOpen(true)}
-                className="flex items-center gap-2 w-full sm:w-auto justify-center transition-colors hover:text-white"
-                style={{
-                  background: "transparent",
-                  color: "#ffffff",
-                  fontSize: "14px",
-                  fontWeight: 400,
-                  borderRadius: "4px",
-                  padding: "10px 20px",
-                  border: "1px solid rgba(255,255,255,0.12)",
-                  textDecoration: "none",
-                }}
-              >
-                Hablar con el equipo
-              </button>
             </div>
           </div>
         </div>
       </div>
-      <ContactTeamModal open={open} onClose={() => setOpen(false)} />
     </section>
   );
 }

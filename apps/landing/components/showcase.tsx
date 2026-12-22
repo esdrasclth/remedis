@@ -415,7 +415,7 @@ export function Showcase() {
                     }}
                   >
                     <span style={{ fontSize: "11px", color: "#4d505d", fontFamily: "monospace" }}>
-                      miempresa.remedis.brandsofts.com
+                      Remedis — Mi Empresa
                     </span>
                   </div>
                 </div>

@@ -112,11 +112,10 @@ El repositorio es un monorepo con las dos caras del producto:
 
 | App | Qué es | Producción |
 | --- | --- | --- |
-| **`apps/web`** | El sistema clínico | Dokploy · [app.remedis.brandsofts.com](https://app.remedis.brandsofts.com) |
+| **`apps/web`** | El sistema clínico | Sin despliegue público; se ejecuta en local o con Docker |
 | **`apps/landing`** | La página pública | Vercel · [remedis.vercel.app](https://remedis.vercel.app) |
 
-La landing no depende del sistema: solo enlaza al registro y al inicio de
-sesión.
+La landing no depende del sistema: sus botones abren el formulario de contacto.
 
 ### Tecnologías
 
@@ -130,7 +129,7 @@ sesión.
 | Suscripciones | Stripe |
 | Landing | Next.js 16 y Tailwind 4, en Vercel |
 | Monorepo | pnpm workspaces y Turborepo |
-| Despliegue | Docker en Dokploy (app) y Vercel (landing) |
+| Despliegue | Docker (app) y Vercel (landing) |
 
 ## Puesta en marcha
 
@@ -176,8 +175,8 @@ apps/
     app/                la página y la API del formulario de contacto
     components/         secciones de la landing
 docs/capturas/          imágenes de este README
-Dockerfile              imagen de apps/web para Dokploy
-docker-compose.yml      app y PostgreSQL en Dokploy
+Dockerfile              imagen de apps/web
+docker-compose.yml      app y PostgreSQL
 ```
 
 ## Scripts

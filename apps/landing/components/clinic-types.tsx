@@ -1,5 +1,5 @@
 import { CheckCircle } from "lucide-react";
-import { APP_URL } from "@/lib/constants";
+import { CONTACT_HREF } from "@/lib/constants";
 
 const TYPES = [
   {
@@ -119,7 +119,7 @@ export function ClinicTypes() {
               </ul>
 
               <a
-                href={`${APP_URL}/register`}
+                href={CONTACT_HREF}
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
@@ -129,7 +129,7 @@ export function ClinicTypes() {
                   textDecoration: "none",
                 }}
               >
-                Comenzar con este tipo →
+                Consultar por este tipo →
               </a>
             </div>
           ))}

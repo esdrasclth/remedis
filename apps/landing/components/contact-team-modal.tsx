@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { X, Mail, Phone, MessageSquare, Building2, User } from "lucide-react";
-import { APP_URL } from "@/lib/constants";
+import { SITE_URL } from "@/lib/constants";
 
 type ContactTeamModalProps = {
   open: boolean;
@@ -71,7 +71,7 @@ export function ContactTeamModal({ open, onClose }: ContactTeamModalProps) {
           email,
           phone,
           clinic: clinic || clinicType,
-          message: `${message}\n\nEnviado desde: ${APP_URL}`,
+          message: `${message}\n\nEnviado desde: ${SITE_URL}`,
           website: String(formData.get("website") || "").trim(),
           startedAt: String(startedAtRef.current),
         }),

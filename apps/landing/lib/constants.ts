@@ -1,2 +1,4 @@
-export const APP_URL = "https://app.remedis.brandsofts.com";
-export const SITE_URL = "https://remedis.brandsofts.com";
+export const SITE_URL = "https://remedis.vercel.app";
+
+// Abre el formulario de contacto (components/contact-host.tsx).
+export const CONTACT_HREF = "#contacto";

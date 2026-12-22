@@ -7,6 +7,7 @@ import { Pricing }          from "@/components/pricing";
 import { FAQ }              from "@/components/faq";
 import { CTA }              from "@/components/cta";
 import { Footer }           from "@/components/footer";
+import { ContactHost }      from "@/components/contact-host";
 import { ScrollAnimations } from "@/components/scroll-animations";
 
 export default function Home() {
@@ -23,6 +24,7 @@ export default function Home() {
         <CTA />
       </main>
       <Footer />
+      <ContactHost />
       <ScrollAnimations />
     </>
   );

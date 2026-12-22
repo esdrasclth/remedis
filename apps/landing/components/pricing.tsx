@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Check, Zap } from "lucide-react";
-import { APP_URL } from "@/lib/constants";
+import { CONTACT_HREF } from "@/lib/constants";
 
 const PLANS = [
   {
@@ -236,7 +236,7 @@ export function Pricing() {
                   </div>
 
                   <a
-                    href={`${APP_URL}/register`}
+                    href={CONTACT_HREF}
                     style={{
                       display: "flex",
                       alignItems: "center",
@@ -256,7 +256,7 @@ export function Pricing() {
                     }}
                   >
                     {p.popular && <Zap style={{ width: 14, height: 14 }} />}
-                    Comenzar gratis — 14 días
+                    Solicitar este plan
                   </a>
 
                   <ul className="flex flex-col gap-2.5">

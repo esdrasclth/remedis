@@ -26,7 +26,7 @@ const FAQS = [
   },
   {
     q: "¿Cómo funciona el subdominio de mi clínica?",
-    a: "Al registrarte, tu clínica recibe un subdominio único: miempresa.remedis.brandsofts.com. Todos tus usuarios acceden desde esa URL con sus propias credenciales.",
+    a: "Tu clínica recibe un subdominio único con el nombre de tu empresa. Todos tus usuarios acceden desde esa URL con sus propias credenciales.",
   },
   {
     q: "¿Puedo cambiar de plan en cualquier momento?",
